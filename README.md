@@ -229,3 +229,7 @@ npm run check
 ```
 
 更多设计、接口和验收资料从 [项目开发文档](docs/README.md) 进入。Agent 开发约定见 [AGENTS.md](AGENTS.md)。
+
+## 贡献者
+
+- [Zhou Lu（@sebelhot）](https://github.com/sebelhot)：修复批量命题的顺序调度、按工具隔离连续失败计数，并补充工作流回归测试（[PR #2](https://github.com/HenryZhu123/Qodex/pull/2)）。
